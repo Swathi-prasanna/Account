@@ -1,0 +1,173 @@
+.pricing-section {
+  background: #f8f8f8;
+  padding-top: 60px;
+  padding-bottom: 80px;
+}
+
+.pricing-subtitle {
+  color: #20b37c;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.pricing-title {
+  font-size: 64px;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 0;
+  line-height: 1.1;
+}
+.pricing-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.pricing-top {
+  background: #d9efeb;
+  text-align: center;
+  padding: 55px 40px 50px;
+  min-height: 315px;
+}
+
+.featured-card .pricing-top {
+  background: #123f40;
+}
+
+.plan-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 25px;
+}
+
+.featured-card .plan-title {
+  color: #fff;
+}
+.price-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-bottom: 55px;
+}
+
+.currency {
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 10px;
+  color: inherit;
+}
+
+.price {
+  font-size: 72px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.month {
+  color: #19b978;
+  font-size:20px;
+  margin-top:28px;
+  margin-left:10px;
+}
+
+.featured-card .price,
+.featured-card .currency {
+  color: #fff;
+}
+.discover-btn {
+  width:100%;
+  max-width:320px;
+  height:50px;
+  border-radius:10px;
+  font-size:18px;
+  font-weight:600;
+}
+
+.btn-discover {
+  background: transparent;
+  border:1px solid #20b37c;
+  color: #111;
+}
+
+.btn-discover:hover {
+  background: #20b37c;
+  color: #fff;
+}
+
+.btn-discover-featured {
+  background: #20b37c;
+  border:none;
+  color: #fff;
+}
+
+.btn-discover-featured:hover {
+  background: #19a46f;
+  color: #fff;
+}
+
+.pricing-bottom {
+  background: #fff;
+  padding:35px 50px 40px;
+}
+
+.feature-list {
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+
+.feature-list li {
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin-bottom: 22px;
+  font-size: 18px;
+  color: #4b4b4b;
+  font-weight:400;
+}
+
+.feature-list li:last-child {
+  margin-bottom:0;
+}
+.feature-icon {
+  width:22px;
+  height:22px;
+  min-width:22px;
+  border-radius:50%;
+  background: #20b37c;
+  color: #fff;
+  display: flex;
+  align-items:center;
+  justify-content:center;
+  font-size:12px;
+}
+
+@media (max-width: 991px) {
+  .pricing-title {
+    font-size: 46px;
+  }
+
+  .pricing-top {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .pricing-title {
+    font-size: 36px;
+  }
+
+  .price {
+    font-size: 58px;
+  }
+
+  .month {
+    font-size: 16px;
+  }
+  .pricing-bottom {
+    padding: 30px;
+  }
+}
